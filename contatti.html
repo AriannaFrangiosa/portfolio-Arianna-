@@ -7,68 +7,313 @@
 
   <title>Contatti | Arianna Frangiosa</title>
 
-  <meta name="description" content="Pagina contatti del portfolio di Arianna Frangiosa.">
-  <meta name="author" content="Arianna Frangiosa">
+  <meta name="description"
+        content="Pagina contatti del portfolio di Arianna Frangiosa.">
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon.png">
-  <link rel="shortcut icon" type="image/png" href="./img/favicon.png">
-  <link rel="apple-touch-icon" href="./img/favicon.png">
+  <meta name="author"
+        content="Arianna Frangiosa">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Open Graph -->
+  <meta property="og:title"
+        content="Contatti | Arianna Frangiosa">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="./css/style.css">
+  <meta property="og:description"
+        content="Contatta Arianna Frangiosa per collaborazioni, progetti e opportunità professionali.">
+
+  <meta property="og:type"
+        content="website">
+
+  <meta property="og:image"
+        content="./img/foto-arianna.jpeg">
+
+  <!-- Favicon -->
+  <link rel="icon"
+        type="image/png"
+        sizes="32x32"
+        href="./img/favicon.png">
+
+  <link rel="shortcut icon"
+        type="image/png"
+        href="./img/favicon.png">
+
+  <link rel="apple-touch-icon"
+        href="./img/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- CSS compilato da Sass -->
+  <link rel="stylesheet"
+        href="./css/style.css">
 </head>
 
 <body>
 
-<header class="site-header">
-  <nav class="navbar">
-    <a href="index.html" class="logo">Arianna Frangiosa</a>
+  <!-- HEADER -->
+  <header class="site-header">
 
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="cv.html">CV</a></li>
-      <li><a href="contatti.html">Contatti</a></li>
-    </ul>
-  </nav>
-</header>
+    <nav class="navbar container-fluid d-flex justify-content-between align-items-center">
 
-<main class="section contact-page">
+      <a href="index.html"
+         class="logo logo-with-img d-flex align-items-center gap-2">
 
-  <span class="section-label">Contatti</span>
-  <h1>Parliamo del tuo progetto.</h1>
+        <img src="./img/logo-af.png"
+             alt="Logo AF">
 
-  <p>
-    Se vuoi collaborare, propormi un progetto o semplicemente conoscermi meglio,
-    puoi compilare il form qui sotto.
-  </p>
+        <span>Arianna Frangiosa</span>
+      </a>
 
-  <form class="contact-form">
+      <ul class="nav-links d-flex align-items-center flex-wrap gap-4 mb-0">
 
-    <label for="nome">Nome</label>
-    <input type="text" id="nome" name="nome" placeholder="Il tuo nome" required>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
 
-    <label for="email">Email</label>
-    <input type="email" id="email" name="email" placeholder="La tua email" required>
+        <li>
+          <a href="cv.html">CV</a>
+        </li>
 
-    <label for="oggetto">Oggetto</label>
-    <input type="text" id="oggetto" name="oggetto" placeholder="Motivo del contatto">
+        <li>
+          <a href="contatti.html">Contatti</a>
+        </li>
 
-    <label for="messaggio">Messaggio</label>
-    <textarea id="messaggio" name="messaggio" rows="6" placeholder="Scrivi qui il tuo messaggio" required></textarea>
+      </ul>
 
-    <button type="submit" class="btn btn-primary">Invia messaggio</button>
+    </nav>
 
-  </form>
+  </header>
 
-</main>
 
-<footer>
-  <p>© 2026 Arianna Frangiosa - Portfolio personale</p>
-</footer>
+  <!-- CONTATTI -->
+  <main class="section contact-page container-fluid">
+
+    <div class="row justify-content-center">
+
+      <div class="col-12 col-lg-10">
+
+        <span class="section-label">
+          Contatti
+        </span>
+
+        <h1>
+          Parliamo del tuo progetto.
+        </h1>
+
+        <p>
+          Se vuoi collaborare, propormi un progetto o semplicemente conoscermi meglio,
+          puoi compilare il form qui sotto.
+        </p>
+
+
+        <div class="row g-5 align-items-start mt-2">
+
+          <!-- FORM -->
+          <div class="col-12 col-lg-8">
+
+            <form class="contact-form">
+
+              <div class="row g-3">
+
+                <div class="col-12 col-md-6">
+                  <label for="nome">
+                    Nome
+                  </label>
+
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Il tuo nome"
+                    required>
+                </div>
+
+
+                <div class="col-12 col-md-6">
+                  <label for="email">
+                    Email
+                  </label>
+
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="La tua email"
+                    required>
+                </div>
+
+
+                <div class="col-12">
+                  <label for="oggetto">
+                    Oggetto
+                  </label>
+
+                  <input
+                    type="text"
+                    id="oggetto"
+                    name="oggetto"
+                    placeholder="Motivo del contatto">
+                </div>
+
+
+                <div class="col-12">
+                  <label for="messaggio">
+                    Messaggio
+                  </label>
+
+                  <textarea
+                    id="messaggio"
+                    name="messaggio"
+                    rows="6"
+                    placeholder="Scrivi qui il tuo messaggio"
+                    required></textarea>
+                </div>
+
+
+                <div class="col-12">
+
+                  <button
+                    type="submit"
+                    class="btn btn-primary">
+                    Invia messaggio
+                  </button>
+
+                </div>
+
+              </div>
+
+            </form>
+
+          </div>
+
+
+          <!-- INFO LATERALI -->
+          <div class="col-12 col-lg-4">
+
+            <div class="cv-block h-100">
+
+              <h2>
+                Perché contattarmi
+              </h2>
+
+              <p>
+                Sono disponibile a valutare collaborazioni, progetti digitali
+                e opportunità professionali legate alla comunicazione,
+                al marketing e alla crescita di attività e brand.
+              </p>
+
+              <p>
+                Il form permette di entrare in contatto senza pubblicare
+                direttamente dati personali come numero di telefono
+                o indirizzo email.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <div class="row g-5 w-100">
+
+        <div class="footer-brand col-12 col-lg-6">
+
+          <h3>
+            Arianna Frangiosa
+          </h3>
+
+          <p>
+            Digital Marketing Portfolio.
+            Comunicazione, crescita digitale e progetti creativi.
+          </p>
+
+        </div>
+
+
+        <div class="footer-menu col-12 col-md-6 col-lg-3">
+
+          <h4>
+            Navigazione
+          </h4>
+
+          <a href="index.html">
+            Home
+          </a>
+
+          <a href="cv.html">
+            CV
+          </a>
+
+          <a href="contatti.html">
+            Contatti
+          </a>
+
+        </div>
+
+
+        <div class="footer-social col-12 col-md-6 col-lg-3">
+
+          <h4>
+            Social
+          </h4>
+
+          <a href="#">
+            Instagram
+          </a>
+
+          <a href="#">
+            LinkedIn
+          </a>
+
+          <a href="https://github.com/AriannaFrangiosa/portfolio-Arianna-"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer-copy">
+      © 2026 Arianna Frangiosa • Realizzato in HTML, CSS, Bootstrap e Sass.
+    </div>
+
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
 
 </body>
+
 </html>

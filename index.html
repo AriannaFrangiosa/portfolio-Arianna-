@@ -7,72 +7,152 @@
 
   <title>Arianna Frangiosa | Digital Marketing Portfolio</title>
 
-  <meta name="description" content="Portfolio personale di Arianna Frangiosa: comunicazione digitale, growth marketing, social media, SEO e progetti digitali.">
-  <meta name="keywords" content="Portfolio, Digital Marketing, SEO, HTML, CSS, Canva, Meta Ads, Google Analytics">
+  <meta name="description"
+        content="Portfolio personale di Arianna Frangiosa: comunicazione digitale, growth marketing, social media, SEO e progetti digitali.">
+
+  <meta name="keywords"
+        content="Portfolio, Digital Marketing, SEO, HTML, CSS, Canva, Meta Ads, Google Analytics">
+
   <meta name="author" content="Arianna Frangiosa">
 
-  <meta property="og:title" content="Arianna Frangiosa | Portfolio">
-  <meta property="og:description" content="Digital Marketing, comunicazione e crescita digitale per attività locali, brand e associazioni.">
+  <!-- Open Graph -->
+  <meta property="og:title"
+        content="Arianna Frangiosa | Digital Marketing Portfolio">
+
+  <meta property="og:description"
+        content="Digital Marketing, comunicazione e crescita digitale per attività locali, brand e associazioni.">
+
   <meta property="og:type" content="website">
-  <meta property="og:image" content="./img/foto-arianna.jpeg">
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon.png">
-  <link rel="shortcut icon" type="image/png" href="./img/favicon.png">
-  <link rel="apple-touch-icon" href="./img/favicon.png">
+  <meta property="og:image"
+        content="./img/foto-arianna.jpeg">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Favicon -->
+  <link rel="icon"
+        type="image/png"
+        sizes="32x32"
+        href="./img/favicon.png">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="./css/style.css">
+  <link rel="shortcut icon"
+        type="image/png"
+        href="./img/favicon.png">
+
+  <link rel="apple-touch-icon"
+        href="./img/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- CSS compilato da Sass -->
+  <link rel="stylesheet"
+        href="./css/style.css">
 </head>
 
 <body>
 
+  <!-- HEADER -->
   <header class="site-header">
-    <nav class="navbar">
 
-      <a href="index.html" class="logo logo-with-img">
-        <img src="./img/logo-af.png" alt="Logo AF">
+    <nav class="navbar container-fluid d-flex justify-content-between align-items-center">
+
+      <a href="index.html"
+         class="logo logo-with-img d-flex align-items-center gap-2">
+
+        <img src="./img/logo-af.png"
+             alt="Logo AF">
+
         <span>Arianna Frangiosa</span>
       </a>
 
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="cv.html">CV</a></li>
-        <li><a href="contatti.html">Contatti</a></li>
+      <ul class="nav-links d-flex align-items-center flex-wrap gap-4 mb-0">
+
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+
+        <li>
+          <a href="cv.html">CV</a>
+        </li>
+
+        <li>
+          <a href="contatti.html">Contatti</a>
+        </li>
+
       </ul>
 
     </nav>
+
   </header>
+
 
   <main>
 
-    <section class="hero">
+    <!-- HERO -->
+    <section class="hero container-fluid">
 
-      <div class="hero-content">
-        <p class="eyebrow">Digital Marketing • Comunicazione • Business locale</p>
+      <div class="row align-items-center w-100 mx-0 g-5">
 
-        <h1>Unisco strategia digitale, creatività ed esperienza reale sul campo.</h1>
+        <div class="hero-content col-12 col-lg-7">
 
-        <p class="hero-text">
-          Sono Arianna Frangiosa, laureata in Comunicazione Digitale e studentessa del Master in Growth Marketing & Generative AI.
-          Da oltre dieci anni lavoro nell’attività di famiglia, dove trasformo idee, prodotti e bisogni dei clienti in azioni concrete di comunicazione e vendita.
-        </p>
+          <p class="eyebrow">
+            Digital Marketing • Comunicazione • Business locale
+          </p>
 
-        <div class="hero-buttons">
-          <a href="cv.html" class="btn btn-primary">Scopri il mio percorso</a>
-          <a href="contatti.html" class="btn btn-outline">Contattami</a>
+          <h1>
+            Unisco strategia digitale, creatività ed esperienza reale sul campo.
+          </h1>
+
+          <p class="hero-text">
+            Sono Arianna Frangiosa, laureata in Comunicazione Digitale e studentessa
+            del Master in Growth Marketing & Generative AI.
+            Da oltre dieci anni lavoro nell’attività di famiglia, dove trasformo idee,
+            prodotti e bisogni dei clienti in azioni concrete di comunicazione e vendita.
+          </p>
+
+          <div class="hero-buttons d-flex flex-wrap gap-3">
+
+            <a href="cv.html"
+               class="btn btn-primary">
+              Scopri il mio percorso
+            </a>
+
+            <a href="contatti.html"
+               class="btn btn-outline">
+              Contattami
+            </a>
+
+          </div>
+
         </div>
-      </div>
 
-      <div class="hero-photo">
-        <img src="./img/foto-arianna.jpeg" alt="Foto di Arianna Frangiosa">
+        <div class="hero-photo col-12 col-lg-5 d-flex justify-content-center justify-content-lg-end">
+
+          <img src="./img/foto-arianna.jpeg"
+               alt="Foto di Arianna Frangiosa"
+               class="img-fluid">
+
+        </div>
+
       </div>
 
     </section>
 
+
+    <!-- STATISTICHE -->
     <section class="stats-section">
 
       <div class="stat-box">
@@ -97,173 +177,521 @@
 
     </section>
 
-    <section class="section about">
-      <span class="section-label">Chi sono</span>
 
-      <h2>Una formazione digitale costruita accanto a un’esperienza lavorativa concreta.</h2>
+    <!-- CHI SONO -->
+    <section class="section about container-fluid">
 
-      <p>
-        Il mio percorso nasce dall’unione tra studio, lavoro e passione per la comunicazione.
-        Ho conseguito la laurea triennale in Comunicazione Digitale presso l’Università degli Studi Guglielmo Marconi
-        e sto proseguendo la mia crescita con il Master in Growth Marketing & Generative AI di Startup Impact.
-      </p>
+      <div class="row">
 
-      <p>
-        Parallelamente, lavoro da oltre dieci anni nell’attività di famiglia. Questa esperienza mi ha permesso di sviluppare
-        competenze pratiche nella gestione degli ordini, nel rapporto con i clienti, nell’organizzazione del magazzino,
-        nell’utilizzo di Excel, nella creazione di contenuti con Canva e nella promozione dell’attività attraverso i canali digitali.
-      </p>
-    </section>
+        <div class="col-12 col-xl-10">
 
-    <section class="section journey">
-      <span class="section-label">Il mio percorso</span>
+          <span class="section-label">
+            Chi sono
+          </span>
 
-      <h2>Studio, lavoro e territorio: tre elementi che definiscono il mio profilo.</h2>
+          <h2>
+            Una formazione digitale costruita accanto a un’esperienza lavorativa concreta.
+          </h2>
 
-      <div class="timeline">
+          <p>
+            Il mio percorso nasce dall’unione tra studio, lavoro e passione per la comunicazione.
+            Ho conseguito la laurea triennale in Comunicazione Digitale presso
+            l’Università degli Studi Guglielmo Marconi e sto proseguendo la mia crescita
+            con il Master in Growth Marketing & Generative AI di Startup Impact.
+          </p>
 
-        <div class="timeline-item">
-          <h3>Laurea in Comunicazione Digitale</h3>
-          <p>Un percorso universitario che mi ha dato basi solide in comunicazione, media digitali e linguaggi del web.</p>
-        </div>
+          <p>
+            Parallelamente, lavoro da oltre dieci anni nell’attività di famiglia.
+            Questa esperienza mi ha permesso di sviluppare competenze pratiche nella
+            gestione degli ordini, nel rapporto con i clienti, nell’organizzazione del
+            magazzino, nell’utilizzo di Excel, nella creazione di contenuti con Canva
+            e nella promozione dell’attività attraverso i canali digitali.
+          </p>
 
-        <div class="timeline-item">
-          <h3>Master in Growth Marketing & Generative AI</h3>
-          <p>Un percorso pratico su marketing digitale, advertising, analisi dati, UX/UI, SEO, HTML, CSS e AI.</p>
-        </div>
-
-        <div class="timeline-item">
-          <h3>10+ anni nell’attività di famiglia</h3>
-          <p>Esperienza quotidiana nella gestione di prodotti, clienti, ordini, magazzino, promozioni e comunicazione commerciale.</p>
-        </div>
-
-        <div class="timeline-item">
-          <h3>Vicepresidente di associazione giovanile</h3>
-          <p>Un ruolo attivo nella creazione di eventi, iniziative sociali e progetti di promozione territoriale.</p>
         </div>
 
       </div>
+
     </section>
 
-    <section class="section skills-section">
-      <span class="section-label">Competenze</span>
 
-      <h2>Le competenze che sto sviluppando e applicando nei miei progetti.</h2>
+    <!-- PERCORSO -->
+    <section class="section journey container-fluid">
 
-      <div class="skills-grid">
+      <span class="section-label">
+        Il mio percorso
+      </span>
 
-        <div class="skill-card">
-          <h3>Marketing digitale</h3>
-          <p>SEO, Meta Ads, Google Ads, funnel, strategia e analisi del pubblico.</p>
+      <h2>
+        Studio, lavoro e territorio: tre elementi che definiscono il mio profilo.
+      </h2>
+
+      <div class="row g-4 mt-3">
+
+        <div class="col-12 col-md-6 col-xl-3">
+
+          <div class="timeline-item h-100">
+
+            <h3>
+              Laurea in Comunicazione Digitale
+            </h3>
+
+            <p>
+              Un percorso universitario che mi ha dato basi solide in comunicazione,
+              media digitali e linguaggi del web.
+            </p>
+
+          </div>
+
         </div>
 
-        <div class="skill-card">
-          <h3>Comunicazione visiva</h3>
-          <p>Creazione di grafiche, contenuti promozionali e materiali social con Canva.</p>
+
+        <div class="col-12 col-md-6 col-xl-3">
+
+          <div class="timeline-item h-100">
+
+            <h3>
+              Master in Growth Marketing & Generative AI
+            </h3>
+
+            <p>
+              Un percorso pratico su marketing digitale, advertising,
+              analisi dati, UX/UI, SEO, HTML, CSS e AI.
+            </p>
+
+          </div>
+
         </div>
 
-        <div class="skill-card">
-          <h3>Analisi e organizzazione</h3>
-          <p>Utilizzo di Excel, gestione dati, listini, ordini, magazzino e attività operative.</p>
+
+        <div class="col-12 col-md-6 col-xl-3">
+
+          <div class="timeline-item h-100">
+
+            <h3>
+              10+ anni nell’attività di famiglia
+            </h3>
+
+            <p>
+              Esperienza quotidiana nella gestione di prodotti, clienti,
+              ordini, magazzino, promozioni e comunicazione commerciale.
+            </p>
+
+          </div>
+
         </div>
 
-        <div class="skill-card">
-          <h3>Sviluppo web</h3>
-          <p>HTML, CSS, Bootstrap, Sass, responsive design e struttura di pagine web.</p>
+
+        <div class="col-12 col-md-6 col-xl-3">
+
+          <div class="timeline-item h-100">
+
+            <h3>
+              Vicepresidente di associazione giovanile
+            </h3>
+
+            <p>
+              Un ruolo attivo nella creazione di eventi, iniziative sociali
+              e progetti di promozione territoriale.
+            </p>
+
+          </div>
+
         </div>
 
       </div>
+
     </section>
 
-    <section class="section projects-section">
-      <span class="section-label">Portfolio</span>
 
-      <h2>Progetti formativi trasformati in casi pratici.</h2>
+    <!-- COMPETENZE -->
+    <section class="section skills-section container-fluid">
 
-      <div class="projects-grid">
+      <span class="section-label">
+        Competenze
+      </span>
 
-        <article class="project-card">
-          <img src="./img/analisi-strategica.jpg" alt="Copertina Analisi strategica" class="project-img">
-          <h3>Analisi strategica</h3>
-          <p>Analisi di un brand/progetto con studio del contesto, obiettivi e strategia digitale.</p>
-          <a href="./progetti/analisi-strategica.pdf" target="_blank" class="project-link">Visualizza progetto</a>
-        </article>
+      <h2>
+        Le competenze che sto sviluppando e applicando nei miei progetti.
+      </h2>
 
-        <article class="project-card">
-          <img src="./img/email-marketing.jpg" alt="Copertina Email Marketing" class="project-img">
-          <h3>Email Marketing</h3>
-          <p>Creazione di una strategia email con contenuti, obiettivi e comunicazione orientata al target.</p>
-          <a href="./progetti/email-marketing.pdf" target="_blank" class="project-link">Visualizza progetto</a>
-        </article>
+      <div class="row g-4 mt-3">
 
-        <article class="project-card">
-          <img src="./img/grafica-social-media.jpg" alt="Copertina Grafica Social Media" class="project-img">
-          <h3>Grafica Social Media</h3>
-          <p>Progetto creativo dedicato alla comunicazione visiva e alla realizzazione di contenuti social.</p>
-          <a href="./progetti/grafica-social-media.pdf" target="_blank" class="project-link">Visualizza progetto</a>
-        </article>
+        <div class="col-12 col-md-6 col-xl-3">
 
-        <article class="project-card">
-          <img src="./img/growth-marketing.jpg" alt="Copertina Growth Marketing" class="project-img">
-          <h3>Growth Marketing</h3>
-          <p>Strategia di crescita con analisi, canali, obiettivi e azioni orientate ai risultati.</p>
-          <a href="./progetti/growth-marketing.pdf" target="_blank" class="project-link">Visualizza progetto</a>
-        </article>
+          <div class="skill-card h-100">
 
-        <article class="project-card">
-          <img src="./img/seo.jpg" alt="Copertina SEO" class="project-img">
-          <h3>SEO</h3>
-          <p>Analisi SEO, keyword research e ottimizzazione dei contenuti per migliorare la visibilità online.</p>
-          <a href="./progetti/seo.pdf" target="_blank" class="project-link">Visualizza progetto</a>
-        </article>
+            <h3>
+              Marketing digitale
+            </h3>
 
-        <article class="project-card">
-          <img src="./img/social-media.jpg" alt="Copertina Social Media" class="project-img">
-          <h3>Social Media</h3>
-          <p>Strategia social con analisi del pubblico, contenuti, canali e obiettivi di comunicazione.</p>
-          <a href="./progetti/social-media.pdf" target="_blank" class="project-link">Visualizza progetto</a>
-        </article>
+            <p>
+              SEO, Meta Ads, Google Ads, funnel, strategia e analisi del pubblico.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-12 col-md-6 col-xl-3">
+
+          <div class="skill-card h-100">
+
+            <h3>
+              Comunicazione visiva
+            </h3>
+
+            <p>
+              Creazione di grafiche, contenuti promozionali
+              e materiali social con Canva.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-12 col-md-6 col-xl-3">
+
+          <div class="skill-card h-100">
+
+            <h3>
+              Analisi e organizzazione
+            </h3>
+
+            <p>
+              Utilizzo di Excel, gestione dati, listini, ordini,
+              magazzino e attività operative.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-12 col-md-6 col-xl-3">
+
+          <div class="skill-card h-100">
+
+            <h3>
+              Sviluppo web
+            </h3>
+
+            <p>
+              HTML, CSS, Bootstrap, Sass, responsive design
+              e struttura di pagine web.
+            </p>
+
+          </div>
+
+        </div>
 
       </div>
+
     </section>
 
+
+    <!-- PORTFOLIO -->
+    <section class="section projects-section container-fluid">
+
+      <span class="section-label">
+        Portfolio
+      </span>
+
+      <h2>
+        Progetti formativi trasformati in casi pratici.
+      </h2>
+
+      <div class="row g-4 mt-3">
+
+        <!-- ANALISI STRATEGICA -->
+        <div class="col-12 col-md-6 col-xl-4">
+
+          <article class="project-card h-100 d-flex flex-column">
+
+            <img src="./img/analisi-strategica.jpg"
+                 alt="Copertina Analisi strategica"
+                 class="project-img img-fluid">
+
+            <h3>
+              Analisi strategica
+            </h3>
+
+            <p>
+              Analisi di un brand/progetto con studio del contesto,
+              obiettivi e strategia digitale.
+            </p>
+
+            <a href="./progetti/analisi-strategica.pdf"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link mt-auto">
+              Visualizza progetto
+            </a>
+
+          </article>
+
+        </div>
+
+
+        <!-- EMAIL MARKETING -->
+        <div class="col-12 col-md-6 col-xl-4">
+
+          <article class="project-card h-100 d-flex flex-column">
+
+            <img src="./img/email-marketing.jpg"
+                 alt="Copertina Email Marketing"
+                 class="project-img img-fluid">
+
+            <h3>
+              Email Marketing
+            </h3>
+
+            <p>
+              Creazione di una strategia email con contenuti,
+              obiettivi e comunicazione orientata al target.
+            </p>
+
+            <a href="./progetti/email-marketing.pdf"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link mt-auto">
+              Visualizza progetto
+            </a>
+
+          </article>
+
+        </div>
+
+
+        <!-- GRAFICA SOCIAL -->
+        <div class="col-12 col-md-6 col-xl-4">
+
+          <article class="project-card h-100 d-flex flex-column">
+
+            <img src="./img/grafica-social-media.jpg"
+                 alt="Copertina Grafica Social Media"
+                 class="project-img img-fluid">
+
+            <h3>
+              Grafica Social Media
+            </h3>
+
+            <p>
+              Progetto creativo dedicato alla comunicazione visiva
+              e alla realizzazione di contenuti social.
+            </p>
+
+            <a href="./progetti/grafica-social-media.pdf"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link mt-auto">
+              Visualizza progetto
+            </a>
+
+          </article>
+
+        </div>
+
+
+        <!-- GROWTH MARKETING -->
+        <div class="col-12 col-md-6 col-xl-4">
+
+          <article class="project-card h-100 d-flex flex-column">
+
+            <img src="./img/growth-marketing.jpg"
+                 alt="Copertina Growth Marketing"
+                 class="project-img img-fluid">
+
+            <h3>
+              Growth Marketing
+            </h3>
+
+            <p>
+              Strategia di crescita con analisi, canali,
+              obiettivi e azioni orientate ai risultati.
+            </p>
+
+            <a href="./progetti/growth-marketing.pdf"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link mt-auto">
+              Visualizza progetto
+            </a>
+
+          </article>
+
+        </div>
+
+
+        <!-- SEO -->
+        <div class="col-12 col-md-6 col-xl-4">
+
+          <article class="project-card h-100 d-flex flex-column">
+
+            <img src="./img/seo.jpg"
+                 alt="Copertina SEO"
+                 class="project-img img-fluid">
+
+            <h3>
+              SEO
+            </h3>
+
+            <p>
+              Analisi SEO, keyword research e ottimizzazione
+              dei contenuti per migliorare la visibilità online.
+            </p>
+
+            <a href="./progetti/seo.pdf"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link mt-auto">
+              Visualizza progetto
+            </a>
+
+          </article>
+
+        </div>
+
+
+        <!-- SOCIAL MEDIA -->
+        <div class="col-12 col-md-6 col-xl-4">
+
+          <article class="project-card h-100 d-flex flex-column">
+
+            <img src="./img/social-media.jpg"
+                 alt="Copertina Social Media"
+                 class="project-img img-fluid">
+
+            <h3>
+              Social Media
+            </h3>
+
+            <p>
+              Strategia social con analisi del pubblico,
+              contenuti, canali e obiettivi di comunicazione.
+            </p>
+
+            <a href="./progetti/social-media.pdf"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link mt-auto">
+              Visualizza progetto
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CTA FINALE -->
     <section class="final-cta">
-      <h2>Vuoi conoscermi meglio?</h2>
-      <p>
-        Nel mio CV trovi il mio percorso completo, le competenze che sto costruendo
-        e i progetti che raccontano la mia crescita professionale.
-      </p>
-      <a href="cv.html" class="btn btn-primary">Vai al CV</a>
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-12 col-lg-8">
+
+            <h2>
+              Vuoi conoscermi meglio?
+            </h2>
+
+            <p>
+              Nel mio CV trovi il mio percorso completo, le competenze
+              che sto costruendo e i progetti che raccontano
+              la mia crescita professionale.
+            </p>
+
+            <a href="cv.html"
+               class="btn btn-primary">
+              Vai al CV
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
     </section>
 
   </main>
 
+
+  <!-- FOOTER -->
   <footer class="footer">
 
     <div class="footer-container">
 
-      <div class="footer-brand">
-        <h3>Arianna Frangiosa</h3>
-        <p>
-          Digital Marketing Portfolio. Comunicazione, crescita digitale e progetti creativi.
-        </p>
-      </div>
+      <div class="row g-5 w-100">
 
-      <div class="footer-menu">
-        <h4>Navigazione</h4>
-        <a href="index.html">Home</a>
-        <a href="cv.html">CV</a>
-        <a href="contatti.html">Contatti</a>
-      </div>
+        <div class="footer-brand col-12 col-lg-6">
 
-      <div class="footer-social">
-        <h4>Social</h4>
-        <a href="#">Instagram</a>
-        <a href="#">LinkedIn</a>
-        <a href="#">GitHub</a>
+          <h3>
+            Arianna Frangiosa
+          </h3>
+
+          <p>
+            Digital Marketing Portfolio.
+            Comunicazione, crescita digitale e progetti creativi.
+          </p>
+
+        </div>
+
+
+        <div class="footer-menu col-12 col-md-6 col-lg-3">
+
+          <h4>
+            Navigazione
+          </h4>
+
+          <a href="index.html">
+            Home
+          </a>
+
+          <a href="cv.html">
+            CV
+          </a>
+
+          <a href="contatti.html">
+            Contatti
+          </a>
+
+        </div>
+
+
+        <div class="footer-social col-12 col-md-6 col-lg-3">
+
+          <h4>
+            Social
+          </h4>
+
+          <a href="#">
+            Instagram
+          </a>
+
+          <a href="#">
+            LinkedIn
+          </a>
+
+          <a href="https://github.com/AriannaFrangiosa/portfolio-Arianna-"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub
+          </a>
+
+        </div>
+
       </div>
 
     </div>
+
 
     <div class="footer-copy">
       © 2026 Arianna Frangiosa • Realizzato in HTML, CSS, Bootstrap e Sass.
@@ -271,5 +699,12 @@
 
   </footer>
 
+
+  <!-- Bootstrap JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+
 </body>
+
 </html>

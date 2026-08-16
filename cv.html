@@ -1,186 +1,451 @@
 <!DOCTYPE html>
 <html lang="it">
-<head>
 
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>CV | Arianna Frangiosa</title>
 
-  <meta name="description" content="Curriculum online di Arianna Frangiosa: comunicazione digitale, growth marketing, esperienza lavorativa e progetti digitali.">
+  <meta name="description"
+        content="Curriculum online di Arianna Frangiosa: comunicazione digitale, growth marketing, esperienza lavorativa, competenze e progetti digitali.">
+
   <meta name="author" content="Arianna Frangiosa">
 
-  <link rel="icon" type="image/png" href="img/favicon.png">
+  <!-- Open Graph -->
+  <meta property="og:title"
+        content="CV | Arianna Frangiosa">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta property="og:description"
+        content="Formazione, esperienza lavorativa, competenze digitali e progetti di Arianna Frangiosa.">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta property="og:type"
+        content="website">
 
-  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:image"
+        content="./img/foto-arianna.jpeg">
 
+  <!-- Favicon -->
+  <link rel="icon"
+        type="image/png"
+        sizes="32x32"
+        href="./img/favicon.png">
+
+  <link rel="shortcut icon"
+        type="image/png"
+        href="./img/favicon.png">
+
+  <link rel="apple-touch-icon"
+        href="./img/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- CSS compilato da Sass -->
+  <link rel="stylesheet"
+        href="./css/style.css">
 </head>
 
 <body>
 
-<header class="site-header">
-  <nav class="navbar">
-    <a href="index.html" class="logo">Arianna Frangiosa</a>
+  <!-- HEADER -->
+  <header class="site-header">
 
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="cv.html">CV</a></li>
-      <li><a href="contatti.html">Contatti</a></li>
-    </ul>
-  </nav>
-</header>
+    <nav class="navbar container-fluid d-flex justify-content-between align-items-center">
 
-<main class="section cv-page">
+      <a href="index.html"
+         class="logo logo-with-img d-flex align-items-center gap-2">
 
-  <span class="section-label">Curriculum</span>
-  <h1>Il mio percorso professionale</h1>
+        <img src="./img/logo-af.png"
+             alt="Logo AF">
 
-  <section class="cv-block">
-    <h2>Profilo</h2>
+        <span>Arianna Frangiosa</span>
+      </a>
 
-    <p>
-      Sono <strong>Arianna Frangiosa</strong>, laureata in Comunicazione Digitale presso
-      l’Università degli Studi Guglielmo Marconi e studentessa del Master in
-      <strong>Growth Marketing & Generative AI</strong> di Startup Impact.
-    </p>
+      <ul class="nav-links d-flex align-items-center flex-wrap gap-4 mb-0">
 
-    <p>
-      Il mio profilo nasce dall’unione tra formazione digitale ed esperienza concreta.
-      Da oltre dieci anni lavoro nell’attività di famiglia, dove mi occupo di gestione
-      degli ordini, rapporto con la clientela, organizzazione del magazzino, utilizzo di Excel,
-      creazione di contenuti con Canva e promozione dell’attività.
-    </p>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
 
-    <p>
-      Conciliare studio e lavoro mi ha insegnato a gestire il tempo, assumermi responsabilità
-      e trovare soluzioni pratiche. Il mio obiettivo è crescere nel mondo del digital marketing,
-      unendo strategia, creatività e capacità organizzativa.
-    </p>
-  </section>
+        <li>
+          <a href="cv.html">CV</a>
+        </li>
 
-  <section class="cv-block">
-    <h2>Formazione</h2>
+        <li>
+          <a href="contatti.html">Contatti</a>
+        </li>
 
-    <div class="cv-item">
-      <h3>Laurea Triennale in Comunicazione Digitale</h3>
-      <p>Università degli Studi Guglielmo Marconi</p>
-    </div>
-
-    <div class="cv-item">
-      <h3>Master in Growth Marketing & Generative AI</h3>
-      <p>Startup Impact — in corso</p>
-    </div>
-  </section>
-
-  <section class="cv-block">
-    <h2>Esperienza lavorativa</h2>
-
-    <div class="cv-item">
-      <h3>Collaboratrice nell’attività di famiglia</h3>
-
-      <p>
-        Da oltre dieci anni collaboro nella gestione quotidiana dell’attività di famiglia,
-        sviluppando competenze operative, commerciali e organizzative.
-      </p>
-
-      <ul>
-        <li>Gestione degli ordini ai fornitori.</li>
-        <li>Assistenza e relazione con la clientela.</li>
-        <li>Organizzazione del magazzino e controllo delle giacenze.</li>
-        <li>Utilizzo di Excel per dati, listini e attività operative.</li>
-        <li>Creazione di grafiche e contenuti promozionali con Canva.</li>
-        <li>Comunicazione social e pubblicità per l’attività.</li>
-        <li>Gestione delle priorità e problem solving quotidiano.</li>
       </ul>
+
+    </nav>
+
+  </header>
+
+
+  <!-- CONTENUTO CV -->
+  <main class="section cv-page container-fluid">
+
+    <div class="row justify-content-center">
+
+      <div class="col-12 col-xl-10">
+
+        <span class="section-label">
+          Curriculum
+        </span>
+
+        <h1>
+          Il mio percorso professionale
+        </h1>
+
+
+        <!-- PROFILO -->
+        <section class="cv-block">
+
+          <h2>
+            Profilo
+          </h2>
+
+          <p>
+            Sono <strong>Arianna Frangiosa</strong>, laureata in Comunicazione Digitale presso
+            l’Università degli Studi Guglielmo Marconi e studentessa del Master in
+            <strong>Growth Marketing & Generative AI</strong> di Startup Impact.
+          </p>
+
+          <p>
+            Il mio profilo nasce dall’unione tra formazione digitale ed esperienza concreta.
+            Da oltre dieci anni lavoro nell’attività di famiglia, dove mi occupo di gestione
+            degli ordini, rapporto con la clientela, organizzazione del magazzino, utilizzo di Excel,
+            creazione di contenuti con Canva e promozione dell’attività.
+          </p>
+
+          <p>
+            Conciliare studio e lavoro mi ha insegnato a gestire il tempo, assumermi responsabilità
+            e trovare soluzioni pratiche. Il mio obiettivo è crescere nel mondo del digital marketing,
+            unendo strategia, creatività e capacità organizzativa.
+          </p>
+
+        </section>
+
+
+        <!-- FORMAZIONE -->
+        <section class="cv-block">
+
+          <h2>
+            Formazione
+          </h2>
+
+          <div class="row g-4">
+
+            <div class="col-12 col-md-6">
+
+              <div class="cv-item h-100">
+                <h3>
+                  Laurea Triennale in Comunicazione Digitale
+                </h3>
+
+                <p>
+                  Università degli Studi Guglielmo Marconi
+                </p>
+              </div>
+
+            </div>
+
+            <div class="col-12 col-md-6">
+
+              <div class="cv-item h-100">
+                <h3>
+                  Master in Growth Marketing & Generative AI
+                </h3>
+
+                <p>
+                  Startup Impact — in corso
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- ESPERIENZA LAVORATIVA -->
+        <section class="cv-block">
+
+          <h2>
+            Esperienza lavorativa
+          </h2>
+
+          <div class="cv-item">
+
+            <h3>
+              Collaboratrice nell’attività di famiglia
+            </h3>
+
+            <p>
+              Da oltre dieci anni collaboro nella gestione quotidiana dell’attività di famiglia,
+              sviluppando competenze operative, commerciali e organizzative.
+            </p>
+
+            <ul>
+              <li>Gestione degli ordini ai fornitori.</li>
+              <li>Assistenza e relazione con la clientela.</li>
+              <li>Organizzazione del magazzino e controllo delle giacenze.</li>
+              <li>Utilizzo di Excel per dati, listini e attività operative.</li>
+              <li>Creazione di grafiche e contenuti promozionali con Canva.</li>
+              <li>Comunicazione social e pubblicità per l’attività.</li>
+              <li>Gestione delle priorità e problem solving quotidiano.</li>
+            </ul>
+
+          </div>
+
+        </section>
+
+
+        <!-- ATTIVITÀ NEL SOCIALE -->
+        <section class="cv-block">
+
+          <h2>
+            Attività nel sociale
+          </h2>
+
+          <div class="cv-item">
+
+            <h3>
+              Vicepresidente di associazione giovanile
+            </h3>
+
+            <p>
+              Ricopro il ruolo di vicepresidente in un’associazione giovanile impegnata nella
+              valorizzazione del territorio e nella creazione di eventi per la comunità locale.
+            </p>
+
+            <ul>
+              <li>Organizzazione e coordinamento di eventi territoriali.</li>
+              <li>Comunicazione online e offline delle iniziative.</li>
+              <li>Collaborazione con volontari, attività locali e realtà del territorio.</li>
+              <li>Gestione di imprevisti, problemi organizzativi e soluzioni operative.</li>
+              <li>Promozione di iniziative sociali e culturali per la comunità.</li>
+            </ul>
+
+          </div>
+
+        </section>
+
+
+        <!-- PROGETTI MASTER -->
+        <section class="cv-block">
+
+          <h2>
+            Progetti del Master
+          </h2>
+
+          <div class="row g-4">
+
+            <div class="col-12 col-md-6">
+
+              <article class="project-card h-100">
+                <h3>SEO</h3>
+
+                <p>
+                  Analisi di un sito web, studio delle keyword e ottimizzazione dei contenuti.
+                </p>
+              </article>
+
+            </div>
+
+            <div class="col-12 col-md-6">
+
+              <article class="project-card h-100">
+                <h3>Meta Ads</h3>
+
+                <p>
+                  Creazione di una strategia pubblicitaria con definizione di pubblico,
+                  obiettivi e creatività.
+                </p>
+              </article>
+
+            </div>
+
+            <div class="col-12 col-md-6">
+
+              <article class="project-card h-100">
+                <h3>Google Analytics 4</h3>
+
+                <p>
+                  Analisi di eventi, utenti e comportamento sul sito per leggere e interpretare i dati.
+                </p>
+              </article>
+
+            </div>
+
+            <div class="col-12 col-md-6">
+
+              <article class="project-card h-100">
+                <h3>UX/UI Design</h3>
+
+                <p>
+                  Studio dell’esperienza utente, wireframe e progettazione di pagine più funzionali.
+                </p>
+              </article>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- COMPETENZE -->
+        <section class="cv-block">
+
+          <h2>
+            Competenze
+          </h2>
+
+          <div class="row g-3">
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">HTML5</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">CSS3</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Bootstrap</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Sass</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">SEO</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Meta Ads</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Google Analytics 4</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Canva</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Excel</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Copywriting</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Problem Solving</div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="skill-card h-100">Gestione del tempo</div>
+            </div>
+
+          </div>
+
+        </section>
+
+      </div>
+
     </div>
-  </section>
 
-  <section class="cv-block">
-    <h2>Attività nel sociale</h2>
+  </main>
 
-    <div class="cv-item">
-      <h3>Vicepresidente di associazione giovanile</h3>
 
-      <p>
-        Ricopro il ruolo di vicepresidente in un’associazione giovanile impegnata nella
-        valorizzazione del territorio e nella creazione di eventi per la comunità locale.
-      </p>
+  <!-- FOOTER -->
+  <footer class="footer">
 
-      <ul>
-        <li>Organizzazione e coordinamento di eventi territoriali.</li>
-        <li>Comunicazione online e offline delle iniziative.</li>
-        <li>Collaborazione con volontari, attività locali e realtà del territorio.</li>
-        <li>Gestione di imprevisti, problemi organizzativi e soluzioni operative.</li>
-        <li>Promozione di iniziative sociali e culturali per la comunità.</li>
-      </ul>
+    <div class="footer-container">
+
+      <div class="row g-5 w-100">
+
+        <div class="footer-brand col-12 col-lg-6">
+
+          <h3>
+            Arianna Frangiosa
+          </h3>
+
+          <p>
+            Digital Marketing Portfolio.
+            Comunicazione, crescita digitale e progetti creativi.
+          </p>
+
+        </div>
+
+
+        <div class="footer-menu col-12 col-md-6 col-lg-3">
+
+          <h4>
+            Navigazione
+          </h4>
+
+          <a href="index.html">Home</a>
+          <a href="cv.html">CV</a>
+          <a href="contatti.html">Contatti</a>
+
+        </div>
+
+
+        <div class="footer-social col-12 col-md-6 col-lg-3">
+
+          <h4>
+            Social
+          </h4>
+
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+
+          <a href="https://github.com/AriannaFrangiosa/portfolio-Arianna-"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub
+          </a>
+
+        </div>
+
+      </div>
+
     </div>
-  </section>
 
-  <section class="cv-block">
-    <h2>Progetti del Master</h2>
-
-    <div class="projects-grid">
-      <article class="project-card">
-        <h3>SEO Audit</h3>
-        <p>
-          Analisi di un sito web, studio delle keyword e ottimizzazione dei contenuti.
-        </p>
-      </article>
-
-      <article class="project-card">
-        <h3>Meta Ads</h3>
-        <p>
-          Creazione di una strategia pubblicitaria con definizione di pubblico,
-          obiettivi e creatività.
-        </p>
-      </article>
-
-      <article class="project-card">
-        <h3>Google Analytics 4</h3>
-        <p>
-          Analisi di eventi, utenti e comportamento sul sito per leggere e interpretare i dati.
-        </p>
-      </article>
-
-      <article class="project-card">
-        <h3>UX/UI Design</h3>
-        <p>
-          Studio dell’esperienza utente, wireframe e progettazione di pagine più funzionali.
-        </p>
-      </article>
+    <div class="footer-copy">
+      © 2026 Arianna Frangiosa • Realizzato in HTML, CSS, Bootstrap e Sass.
     </div>
-  </section>
 
-  <section class="cv-block">
-    <h2>Competenze</h2>
+  </footer>
 
-    <div class="skills-grid">
-      <div class="skill-card">HTML5</div>
-      <div class="skill-card">CSS3</div>
-      <div class="skill-card">Bootstrap</div>
-      <div class="skill-card">Sass</div>
-      <div class="skill-card">SEO</div>
-      <div class="skill-card">Meta Ads</div>
-      <div class="skill-card">Google Analytics 4</div>
-      <div class="skill-card">Canva</div>
-      <div class="skill-card">Excel</div>
-      <div class="skill-card">Copywriting</div>
-      <div class="skill-card">Problem Solving</div>
-      <div class="skill-card">Gestione del tempo</div>
-    </div>
-  </section>
 
-</main>
-
-<footer>
-  <p>© 2026 Arianna Frangiosa - Curriculum online</p>
-</footer>
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
 
 </body>
+
 </html>
